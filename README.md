@@ -154,7 +154,7 @@ revision; see `CHANGELOG.md`. Release 4.17 remains available (tag `v4.17`; Zenod
 
 ## Citation and license
 
-Cite the article and this release as described in `CITATION.cff`. A DOI will be added when the release is archived.
+Cite the article and this release as described in `CITATION.cff`. Release 4.18 is permanently archived on Zenodo under DOI [10.5281/zenodo.24631417](https://doi.org/10.5281/zenodo.24631417).
 The code is released under the MIT License (`LICENSE`); the data compiled by the authors, the results, tables,
 figures and documentation under CC BY 4.0 (`LICENSE-DATA.md`), which also describes the terms of the third-party
 sources.
@@ -168,7 +168,13 @@ Contact: Malihe Aliasgari, Department of Mathematical Sciences, Kean University.
 
 ## Permanent Archive and DOI
 
-Release 4.18 will be archived on Zenodo as a new version of the record, under its own DOI, which will be added here.
-Release 4.17 is permanently archived under DOI [10.5281/zenodo.24558799](https://doi.org/10.5281/zenodo.24558799).
+Release 4.18 is permanently archived on Zenodo:
 
-Researchers using the datasets, software, or statistical results are encouraged to cite both the original article and the archived replication package.
+- Version 4.18 DOI: [10.5281/zenodo.24631417](https://doi.org/10.5281/zenodo.24631417)
+- Publication date: November 28, 2026
+- [Zenodo Record](https://zenodo.org/records/24631417)
+- [GitHub Release v4.18](https://github.com/malihealiasgari20/FDIC-SNFF-Decision-Framework/releases/tag/v4.18)
+
+Release 4.17 remains permanently archived under DOI [10.5281/zenodo.24558799](https://doi.org/10.5281/zenodo.24558799).
+
+Researchers using the datasets, software, or statistical results are encouraged to cite both the article and the archived replication package.
